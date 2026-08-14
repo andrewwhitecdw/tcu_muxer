@@ -7,7 +7,6 @@ CFLAGS += -Wreturn-type -Wmultichar  -Wunused -Wmissing-braces -Werror
 CFLAGS += -Wno-missing-field-initializers
 
 CEXTRA = -pthread -std=gnu99
-SOURCES = tcu_com.c
 
 all: tcu_muxer
 
