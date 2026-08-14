@@ -15,5 +15,4 @@ tcu_muxer: tcu_com.c
 	$(CC) $(CFLAGS) $(CEXTRA) tcu_com.c -o tcu_muxer
 
 clean:
-	rm -f *.o
 	rm -f tcu_muxer
