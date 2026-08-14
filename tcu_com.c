@@ -930,7 +930,7 @@ void* tty_input_handler(void *arg)
                 } else {
 not_escape_ch:
                         assert(cur_rx_guest < (int) (pty_max_count));
-                        ret_val = patch2flush_stream(pty_data[cur_rx_guest].fd, cur_rx_guest,
+                        (void)patch2flush_stream(pty_data[cur_rx_guest].fd, cur_rx_guest,
                                 ch, &seen_n[cur_rx_guest], &seen_r[cur_rx_guest]);
                 }
             }
