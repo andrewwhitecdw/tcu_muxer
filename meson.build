@@ -9,8 +9,7 @@ if get_option('tests').allowed()
         'tcu_muxer_test',
         'tcu_com.c',
         dependencies: thread_dep,
-        cpp_args: '-DUNIT_TEST',
+        c_args: '-DUNIT_TEST',
     )
-    # TODO(ed) tests do not currently pass.  Not clear why.
-    #test('tcu_muxer_test', ut)
+    test('tcu_muxer_test', ut)
 endif
